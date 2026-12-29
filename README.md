@@ -7,3 +7,5 @@ Turns a shop's rough end of day sales notes into a clean summary: the day's tota
 Run `/sales-day-summarizer` followed by the day's rough sales notes — or just say "Summarize today's sales".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
